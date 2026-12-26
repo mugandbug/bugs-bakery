@@ -1,0 +1,15 @@
+body {
+  background: lavenderblush;
+  font-family: sans-serif;
+  font-size: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: crimson;
+  font-size: 60px;
+}
+
+img {
+  width: 200px;
+}
